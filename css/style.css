@@ -19,7 +19,7 @@ nav {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 12px;
+    gap: 15px;
 }
 #actions{
     display: flex;
@@ -65,6 +65,11 @@ input {
 main {
   background-color: white;
   padding: 32px 72px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
 }
 
 nav button {
@@ -85,6 +90,10 @@ nav button {
 
 .card-footer {
   font-size: 14px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .card-footer * {
@@ -94,6 +103,15 @@ nav button {
 #subnav {
   padding: 32px 72px 0;
   background-color: white;
+  display: flex;
+  justify-content: space-between;
+
+}
+#sort {
+  display: flex;
+}
+#filter {
+  display: flex;
 }
 
 #subnav button {
@@ -103,10 +121,31 @@ nav button {
   background-color: white;
 }
 
+
+#hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+#headers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#trending {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
 #trending p {
   background-color: white;
   color: black;
   border-radius: 50px;
   padding: 6px 15px;
-}
 
+}
